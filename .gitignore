@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Data: not redistributed; download the six TDC datasets as described in README
+data/
+
+# Local reproducibility records / snapshots (not part of the repository)
+freeze/
+
+# Regenerable intermediate model-prediction cache
+results/pred_cache/
+
+# Personal notes / reports should not be part of the project
+reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

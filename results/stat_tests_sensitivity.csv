@@ -1,0 +1,13 @@
+family,task,scope,comparison,metric,n_pairs,n_zero,mean_diff,median_diff,ci_low,ci_high,statistic,p_value,note
+H1,classification,ALL,random - scaffold,PR_AUC,75,0,0.05284981661476902,0.043641279574543446,0.030669748327785795,0.05788671582621763,355.0,1.6026519391492594e-08,sensitivity: classification primary metric replaced by PR-AUC; positive = random better
+H1,regression,ALL,random - scaffold,MAE,15,0,-0.07837532212783961,-0.0831499604075217,-0.08850685727208318,-0.06574181639792648,0.0,6.103515625e-05,sensitivity: MAE; negative = random lower error
+H1,regression,ALL,random - scaffold,Spearman,15,0,0.09124597092920181,0.08729524492786833,0.06172849486011711,0.1028105573068856,0.0,6.103515625e-05,sensitivity: Spearman; positive = random better
+H3,classification,ALL,ad - random @50%,Brier,150,0,-0.018802244107406666,-0.022834484533635596,-0.025592972551657406,-0.0201779966342296,1549.0,1.1825163170835207e-14,sensitivity: coverage; negative = AD lower error
+H3,classification,ALL,ad - random @70%,Brier,150,0,-0.011968823211742648,-0.013020686981716052,-0.014530701535468482,-0.0110006528145099,1292.0,2.4017787125237544e-16,sensitivity: coverage; negative = AD lower error
+H3,classification,ALL,ad - random @90%,Brier,150,0,-0.003293609111965863,-0.0031841179059024505,-0.003809950789375346,-0.0019230769230768954,2575.0,6.918567550608462e-09,sensitivity: coverage; negative = AD lower error
+H3,classification,ALL,ad - random @50%,error_rate,150,1,-0.02612951004387469,-0.03331980519480526,-0.03869539551357731,-0.027626391465677247,1695.5,1.6344776195277844e-13,sensitivity: coverage; negative = AD lower error
+H3,classification,ALL,ad - random @70%,error_rate,150,1,-0.015478134317158793,-0.01697883371014271,-0.02058846772803035,-0.014400440044004401,1716.5,2.2018068738002594e-13,sensitivity: coverage; negative = AD lower error
+H3,classification,ALL,ad - random @90%,error_rate,150,1,-0.0035422261791923787,-0.0027118151047175465,-0.005900124262193204,-0.0013063063063063624,3245.5,9.065733807146219e-06,sensitivity: coverage; negative = AD lower error
+H3,regression,ALL,ad - random @50%,RMSE,30,0,-0.06141797677888764,-0.06315421872502386,-0.06931684031517316,-0.03957465732417123,10.0,8.009374141693115e-08,sensitivity: coverage; negative = AD lower error
+H3,regression,ALL,ad - random @70%,RMSE,30,0,-0.04007524076392589,-0.040005650719032004,-0.04463955538893005,-0.02785654047170641,9.0,6.146728992462158e-08,sensitivity: coverage; negative = AD lower error
+H3,regression,ALL,ad - random @90%,RMSE,30,0,-0.008320702199713651,-0.006788112700507859,-0.011373767915324795,0.00010748200049323642,98.0,0.00466480478644371,sensitivity: coverage; negative = AD lower error

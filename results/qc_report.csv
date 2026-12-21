@@ -1,0 +1,157 @@
+category,check,dataset,status,detail
+data,n_nonempty,caco2_wang,PASS,n=902
+data,label_finite,caco2_wang,PASS,"范围 [-7.76, -3.51]"
+data,label_has_variance,caco2_wang,PASS,sd=0.776
+data,smiles_unique,caco2_wang,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,caco2_wang,PASS,骨架 447 / 分子 902
+data,empty_scaffold_info,caco2_wang,PASS,无环分子（空骨架）25 个
+data,table1_n_match,caco2_wang,PASS,table1=902 meta=902
+data,table1_scaffolds_match,caco2_wang,PASS,table1=447 meta=447
+feature,shape,caco2_wang,PASS,"morgan=(902, 2048), maccs=(902, 167)"
+feature,dtype_uint8,caco2_wang,PASS,"uint8, uint8"
+feature,binary_values,caco2_wang,PASS,"取值 [0, 1]"
+feature,morgan_density,caco2_wang,PASS,平均 49.2 个 1（每分子）
+feature,no_zero_rows,caco2_wang,PASS,全 0 行 0 个
+feature,maccs_density,caco2_wang,PASS,平均 50.0 个 1
+split,random_files_complete,caco2_wang,PASS,无问题
+split,random_ratio,caco2_wang,PASS,"train=0.799, val=0.100, test=0.101"
+split,random_val_test_nonempty,caco2_wang,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,caco2_wang,PASS,各 seed 均在容差内
+split,random_overlap_info,caco2_wang,PASS,train-test 平均重叠 40.0 个骨架
+split,scaffold_files_complete,caco2_wang,PASS,无问题
+split,scaffold_ratio,caco2_wang,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,caco2_wang,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,caco2_wang,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,caco2_wang,PASS,train-test 最大重叠 0
+data,n_nonempty,bioavailability_ma,PASS,n=640
+data,label_binary,bioavailability_ma,PASS,"取值 [0, 1]"
+data,pos_rate_reasonable,bioavailability_ma,PASS,正例率 0.769
+data,smiles_unique,bioavailability_ma,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,bioavailability_ma,PASS,骨架 439 / 分子 640
+data,empty_scaffold_info,bioavailability_ma,PASS,无环分子（空骨架）17 个
+data,table1_n_match,bioavailability_ma,PASS,table1=640 meta=640
+data,table1_scaffolds_match,bioavailability_ma,PASS,table1=439 meta=439
+feature,shape,bioavailability_ma,PASS,"morgan=(640, 2048), maccs=(640, 167)"
+feature,dtype_uint8,bioavailability_ma,PASS,"uint8, uint8"
+feature,binary_values,bioavailability_ma,PASS,"取值 [0, 1]"
+feature,morgan_density,bioavailability_ma,PASS,平均 43.2 个 1（每分子）
+feature,no_zero_rows,bioavailability_ma,PASS,全 0 行 0 个
+feature,maccs_density,bioavailability_ma,PASS,平均 47.9 个 1
+split,random_files_complete,bioavailability_ma,PASS,无问题
+split,random_ratio,bioavailability_ma,PASS,"train=0.800, val=0.100, test=0.100"
+split,random_val_test_nonempty,bioavailability_ma,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,bioavailability_ma,PASS,各 seed 均在容差内
+split,random_overlap_info,bioavailability_ma,PASS,train-test 平均重叠 19.7 个骨架
+split,random_both_classes,bioavailability_ma,PASS,所有划分两侧均含两类
+split,scaffold_files_complete,bioavailability_ma,PASS,无问题
+split,scaffold_ratio,bioavailability_ma,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,bioavailability_ma,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,bioavailability_ma,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,bioavailability_ma,PASS,train-test 最大重叠 0
+split,scaffold_both_classes,bioavailability_ma,PASS,所有划分两侧均含两类
+data,n_nonempty,bbb_martins,PASS,n=1965
+data,label_binary,bbb_martins,PASS,"取值 [0, 1]"
+data,pos_rate_reasonable,bbb_martins,PASS,正例率 0.763
+data,smiles_unique,bbb_martins,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,bbb_martins,PASS,骨架 1019 / 分子 1965
+data,empty_scaffold_info,bbb_martins,PASS,无环分子（空骨架）95 个
+data,table1_n_match,bbb_martins,PASS,table1=1965 meta=1965
+data,table1_scaffolds_match,bbb_martins,PASS,table1=1019 meta=1019
+feature,shape,bbb_martins,PASS,"morgan=(1965, 2048), maccs=(1965, 167)"
+feature,dtype_uint8,bbb_martins,PASS,"uint8, uint8"
+feature,binary_values,bbb_martins,PASS,"取值 [0, 1]"
+feature,morgan_density,bbb_martins,PASS,平均 43.0 个 1（每分子）
+feature,no_zero_rows,bbb_martins,PASS,全 0 行 0 个
+feature,maccs_density,bbb_martins,PASS,平均 46.2 个 1
+split,random_files_complete,bbb_martins,PASS,无问题
+split,random_ratio,bbb_martins,PASS,"train=0.800, val=0.100, test=0.100"
+split,random_val_test_nonempty,bbb_martins,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,bbb_martins,PASS,各 seed 均在容差内
+split,random_overlap_info,bbb_martins,PASS,train-test 平均重叠 69.7 个骨架
+split,random_both_classes,bbb_martins,PASS,所有划分两侧均含两类
+split,scaffold_files_complete,bbb_martins,PASS,无问题
+split,scaffold_ratio,bbb_martins,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,bbb_martins,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,bbb_martins,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,bbb_martins,PASS,train-test 最大重叠 0
+split,scaffold_both_classes,bbb_martins,PASS,所有划分两侧均含两类
+data,n_nonempty,clintox,PASS,n=1440
+data,label_binary,clintox,PASS,"取值 [0, 1]"
+data,pos_rate_reasonable,clintox,PASS,正例率 0.065
+data,smiles_unique,clintox,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,clintox,PASS,骨架 769 / 分子 1440
+data,empty_scaffold_info,clintox,PASS,无环分子（空骨架）129 个
+data,table1_n_match,clintox,PASS,table1=1440 meta=1440
+data,table1_scaffolds_match,clintox,PASS,table1=769 meta=769
+feature,shape,clintox,PASS,"morgan=(1440, 2048), maccs=(1440, 167)"
+feature,dtype_uint8,clintox,PASS,"uint8, uint8"
+feature,binary_values,clintox,PASS,"取值 [0, 1]"
+feature,morgan_density,clintox,PASS,平均 43.6 个 1（每分子）
+feature,no_zero_rows,clintox,PASS,全 0 行 0 个
+feature,maccs_density,clintox,PASS,平均 46.0 个 1
+split,random_files_complete,clintox,PASS,无问题
+split,random_ratio,clintox,PASS,"train=0.800, val=0.100, test=0.100"
+split,random_val_test_nonempty,clintox,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,clintox,PASS,各 seed 均在容差内
+split,random_overlap_info,clintox,PASS,train-test 平均重叠 41.0 个骨架
+split,random_both_classes,clintox,PASS,所有划分两侧均含两类
+split,scaffold_files_complete,clintox,PASS,无问题
+split,scaffold_ratio,clintox,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,clintox,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,clintox,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,clintox,PASS,train-test 最大重叠 0
+split,scaffold_both_classes,clintox,PASS,所有划分两侧均含两类
+data,n_nonempty,ames,PASS,n=7255
+data,label_binary,ames,PASS,"取值 [0, 1]"
+data,pos_rate_reasonable,ames,PASS,正例率 0.545
+data,smiles_unique,ames,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,ames,PASS,骨架 1576 / 分子 7255
+data,empty_scaffold_info,ames,PASS,无环分子（空骨架）1260 个
+data,table1_n_match,ames,PASS,table1=7255 meta=7255
+data,table1_scaffolds_match,ames,PASS,table1=1576 meta=1576
+feature,shape,ames,PASS,"morgan=(7255, 2048), maccs=(7255, 167)"
+feature,dtype_uint8,ames,PASS,"uint8, uint8"
+feature,binary_values,ames,PASS,"取值 [0, 1]"
+feature,morgan_density,ames,PASS,平均 27.6 个 1（每分子）
+feature,no_zero_rows,ames,PASS,全 0 行 0 个
+feature,maccs_density,ames,PASS,平均 29.9 个 1
+split,random_files_complete,ames,PASS,无问题
+split,random_ratio,ames,PASS,"train=0.800, val=0.100, test=0.100"
+split,random_val_test_nonempty,ames,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,ames,PASS,各 seed 均在容差内
+split,random_overlap_info,ames,PASS,train-test 平均重叠 211.0 个骨架
+split,random_both_classes,ames,PASS,所有划分两侧均含两类
+split,scaffold_files_complete,ames,PASS,无问题
+split,scaffold_ratio,ames,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,ames,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,ames,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,ames,PASS,train-test 最大重叠 0
+split,scaffold_both_classes,ames,PASS,所有划分两侧均含两类
+data,n_nonempty,cyp3a4_veith,PASS,n=12328
+data,label_binary,cyp3a4_veith,PASS,"取值 [0, 1]"
+data,pos_rate_reasonable,cyp3a4_veith,PASS,正例率 0.415
+data,smiles_unique,cyp3a4_veith,PASS,规范 SMILES 无重复
+data,scaffolds_lt_n,cyp3a4_veith,PASS,骨架 7427 / 分子 12328
+data,empty_scaffold_info,cyp3a4_veith,PASS,无环分子（空骨架）277 个
+data,table1_n_match,cyp3a4_veith,PASS,table1=12328 meta=12328
+data,table1_scaffolds_match,cyp3a4_veith,PASS,table1=7427 meta=7427
+feature,shape,cyp3a4_veith,PASS,"morgan=(12328, 2048), maccs=(12328, 167)"
+feature,dtype_uint8,cyp3a4_veith,PASS,"uint8, uint8"
+feature,binary_values,cyp3a4_veith,PASS,"取值 [0, 1]"
+feature,morgan_density,cyp3a4_veith,PASS,平均 43.7 个 1（每分子）
+feature,no_zero_rows,cyp3a4_veith,PASS,全 0 行 0 个
+feature,maccs_density,cyp3a4_veith,PASS,平均 48.3 个 1
+split,random_files_complete,cyp3a4_veith,PASS,无问题
+split,random_ratio,cyp3a4_veith,PASS,"train=0.800, val=0.100, test=0.100"
+split,random_val_test_nonempty,cyp3a4_veith,PASS,各 seed 验证/测试均非空
+split,random_per_seed_ratio,cyp3a4_veith,PASS,各 seed 均在容差内
+split,random_overlap_info,cyp3a4_veith,PASS,train-test 平均重叠 408.3 个骨架
+split,random_both_classes,cyp3a4_veith,PASS,所有划分两侧均含两类
+split,scaffold_files_complete,cyp3a4_veith,PASS,无问题
+split,scaffold_ratio,cyp3a4_veith,PASS,"train=0.800, val=0.100, test=0.100"
+split,scaffold_val_test_nonempty,cyp3a4_veith,PASS,各 seed 验证/测试均非空
+split,scaffold_per_seed_ratio,cyp3a4_veith,PASS,各 seed 均在容差内
+split,scaffold_overlap_zero,cyp3a4_veith,PASS,train-test 最大重叠 0
+split,scaffold_both_classes,cyp3a4_veith,PASS,所有划分两侧均含两类
+overall,dataset_count,ALL,PASS,6 个数据集
+overall,total_molecules,ALL,PASS,"合计 24,530 个分子"

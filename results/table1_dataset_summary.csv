@@ -1,0 +1,7 @@
+dataset,task,label_col,n_raw,n_label_ok,n_smiles_nonempty,n_parsed,n_conflict,n_final,pos_rate,dropped,n_scaffolds
+caco2_wang,regression,Y,910,910,910,910,4,902,,8,447
+bioavailability_ma,classification,Y,640,640,640,640,0,640,0.7688,0,439
+bbb_martins,classification,Y,2039,2039,2039,2039,10,1965,0.7634,74,1019
+clintox,classification,Y,1478,1478,1478,1478,19,1440,0.0646,38,769
+ames,classification,Y,7278,7278,7278,7278,0,7255,0.5446,23,1576
+cyp3a4_veith,classification,Y,12328,12328,12328,12328,0,12328,0.4145,0,7427
