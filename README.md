@@ -67,9 +67,9 @@ python -m pip install -r requirements.txt
 
 ```text
 .
-├─ src/                 # 01–12 全部分析脚本
+├─ src/                 # 01–13 全部分析脚本
 ├─ results/             # 最终表、指标与预测（不含 pred_cache）
-├─ figures/             # Fig 1–4（pdf + png）
+├─ figures/             # Fig 1–4 与补充图 S1–S15（pdf + png）
 ├─ data/                # 需自行下载；被 .gitignore 忽略
 ├─ freeze/              # 本地复现记录/快照；被 .gitignore 忽略
 ├─ requirements.txt
@@ -94,6 +94,7 @@ python src/09_figures.py                # Fig 1–4
 python src/10_robustness.py             # D4：种子波动、指标/覆盖率敏感性
 python src/11_fingerprint_sensitivity.py # D4：Morgan / MACCS / Combined 指纹敏感性
 python src/12_error_analysis.py          # D4：高误差与高置信度错分样本
+python src/13_supplementary_figures.py  # 一次性生成全部补充图 S1–S15（主指标绝对值、可靠性曲线、适用域、种子波动、指纹敏感性、错误分析）
 ```
 
 > 划分比例实际为 **80/10/10**（`03_splits.py` 的 `FRACS = (0.8, 0.1, 0.1)`）。
@@ -155,9 +156,10 @@ python src/12_error_analysis.py          # D4：高误差与高置信度错分�
 | H1/H2/H3 全部检验 | `results/stat_tests.csv` |
 | D4 稳健性 | `results/seed_variability.csv`、`stat_tests_sensitivity.csv`、`tableS_*.csv`、`ad_similarity_correlation.csv`、`error_summary.csv`、`error_examples*.csv` |
 | 预测与缓存 | `results/predictions.parquet`、`pred_cache/`（缓存不纳入版本控制） |
-| 图 | `figures/fig1_performance_drop.{pdf,png}`、`fig2_reliability`、`fig3_risk_coverage`、`fig4_error_vs_similarity` |
+| 图 | `figures/fig1_performance_drop.{pdf,png}`、`fig2_reliability`、`fig3_risk_coverage`、`fig4_error_vs_similarity`；补充图 `figS1–figS15_*` |
+| 全模型可靠性结果 | `results/reliability_all_pooled_metrics.csv`（150 行 pooled ECE/Brier）、`results/reliability_all_pooled_curves.csv`（1,313 行曲线点） |
 
-结果文件是完整的；所有指标和检验都能在本地由 `src/01–12` 重新生成。
+结果文件是完整的；所有指标和检验都能在本地由 `src/01–13` 重新生成。
 
 ## 复现性说明
 
