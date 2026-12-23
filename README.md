@@ -156,7 +156,7 @@ python src/13_supplementary_figures.py  # 一次性生成全部补充图 S1–S1
 | H1/H2/H3 全部检验 | `results/stat_tests.csv` |
 | D4 稳健性 | `results/seed_variability.csv`、`stat_tests_sensitivity.csv`、`tableS_*.csv`、`ad_similarity_correlation.csv`、`error_summary.csv`、`error_examples*.csv` |
 | 预测与缓存 | `results/predictions.parquet`、`pred_cache/`（缓存不纳入版本控制） |
-| 图 | `figures/fig1_performance_drop.{pdf,png}`、`fig2_reliability`、`fig3_risk_coverage`、`fig4_error_vs_similarity`；补充图 `figS1–figS15_*` |
+| 图 | `figures/fig1_performance_drop.{pdf,png}`、`fig2_reliability`、`fig3_risk_coverage`、`fig4_error_vs_similarity`；补充图分块 `figS1–figS15_*`；论文用合并补充图 `figS1_performance`、`figS2_reliability`、`figS3_applicability`、`figS4_robustness_error` |
 | 全模型可靠性结果 | `results/reliability_all_pooled_metrics.csv`（150 行 pooled ECE/Brier）、`results/reliability_all_pooled_curves.csv`（1,313 行曲线点） |
 
 结果文件是完整的；所有指标和检验都能在本地由 `src/01–13` 重新生成。
